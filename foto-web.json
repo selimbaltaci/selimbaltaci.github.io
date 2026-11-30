@@ -2959,6 +2959,43 @@
       }
     }
   },
+  "images/secilmis-kareler/foto126.JPG": {
+    "sha256": "4664dd34286b3b428ddbbd687d1d9c84ecb2bccce376f0cff4ab4215ee6c5e74",
+    "width": 1536,
+    "height": 2048,
+    "variants": {
+      "small": {
+        "src": "site-media/411f0b8d61dfd96f69-small.jpg",
+        "width": 360,
+        "height": 480,
+        "bytes": 24463
+      },
+      "thumb": {
+        "src": "site-media/411f0b8d61dfd96f69-thumb.jpg",
+        "width": 720,
+        "height": 960,
+        "bytes": 87116
+      },
+      "cover": {
+        "src": "site-media/411f0b8d61dfd96f69-cover.jpg",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 231751
+      },
+      "share": {
+        "src": "site-media/411f0b8d61dfd96f69-share.jpg",
+        "width": 900,
+        "height": 1200,
+        "bytes": 128306
+      },
+      "full": {
+        "src": "images/secilmis-kareler/foto126.JPG",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 366794
+      }
+    }
+  },
   "images/secilmis-kareler/foto87.JPG": {
     "sha256": "b4a5fcb73618b929518843db5f0d47d7ed495a3c5d2305a6f636266db4e06ec8",
     "width": 1152,
